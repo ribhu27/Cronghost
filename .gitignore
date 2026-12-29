@@ -1,0 +1,5 @@
+__pycache__/
+.cronghost/
+.cronghost-test-*/
+web/node_modules/
+web/.npm-logs/
